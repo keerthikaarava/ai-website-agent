@@ -1,0 +1,10 @@
+# Dependency directories
+node_modules/
+
+# Local environment variables containing sensitive keys
+.env
+.env.local
+
+# Operating system logs
+.DS_Store
+Thumbs.db
